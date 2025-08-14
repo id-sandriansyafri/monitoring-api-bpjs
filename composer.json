@@ -16,6 +16,7 @@
         "spatie/laravel-data": "^4.17",
         "spatie/laravel-health": "^1.34",
         "spatie/laravel-http-logger": "^1.11",
+        "spatie/laravel-schedule-monitor": "^3.10",
         "spatie/laravel-settings": "^3.4"
     },
     "require-dev": {
